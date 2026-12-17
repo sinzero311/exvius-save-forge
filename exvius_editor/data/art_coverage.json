@@ -1,0 +1,20 @@
+{
+ "all": {
+  "units": "3679/3937",
+  "equipment": "4331/4447",
+  "materia": "1822/1832",
+  "items": "4884/5217",
+  "important": "598/608",
+  "vision_cards": "339/385",
+  "espers": "19/21"
+ },
+ "named": {
+  "units": "3679/3937",
+  "equipment": "4331/4447",
+  "materia": "1822/1832",
+  "items": "4884/5217",
+  "important": "598/608",
+  "vision_cards": "339/385",
+  "espers": "19/21"
+ }
+}

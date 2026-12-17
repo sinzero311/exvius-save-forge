@@ -1,0 +1,47 @@
+# secrets and signing keys: never commit these
+keys-private/
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keystore-password.txt
+.env
+.env.*
+*.token
+secrets*
+
+# build output and big files (downloads are on the website instead)
+build/
+dist/
+out/
+coverage/
+target/
+web-dist-site/
+web-src/pyodide/
+android/build/
+packaging/pyi-work/
+packaging/wineprefix/
+packaging/wintools/
+release/
+public/
+*.apk
+*.exe
+*.zip
+*.idsig
+
+# tools and caches
+node_modules/
+.wrangler/
+.cache/
+__pycache__/
+*.pyc
+.venv*/
+
+# personal saves and local test data
+test-home/
+saves/
+campaign*.json
+*.save
+screenshots-private/

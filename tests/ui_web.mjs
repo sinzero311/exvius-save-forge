@@ -1,0 +1,54 @@
+// Web edition test at phone size: open a generic save, edit, export, then the box re-validates the download.
+import { chromium, devices } from "playwright-core";
+import fs from "fs";
+const [url, out, sample, exportTo] = process.argv.slice(2);
+const browser = await chromium.launch({ executablePath: "/usr/bin/google-chrome", args: ["--no-sandbox"] });
+const ctx = await browser.newContext({ ...devices["Pixel 7"], acceptDownloads: true });
+const page = await ctx.newPage();
+const errors = [];
+page.on("pageerror", e => errors.push("pageerror: " + e.message));
+page.on("console", m => { if (m.type() === "error" && !/404|Failed to load resource|ERR_/.test(m.text())) errors.push("console: " + m.text()); });
+const shot = async n => { await page.waitForTimeout(800); await page.screenshot({ path: out + "/" + n + ".png" }); console.log("shot", n); };
+const waitImgs = async () => { await page.waitForFunction(() => Array.from(document.images).filter(i => i.getBoundingClientRect().top < innerHeight).every(i => i.complete), null, { timeout: 30000 }).catch(() => {}); };
+const t0 = Date.now();
+await page.goto(url);
+await page.waitForSelector(".hero", { timeout: 120000 });
+console.log("boot ms", Date.now() - t0);
+await shot("30-web-phone-welcome");
+const [fc] = await Promise.all([page.waitForEvent("filechooser"), page.click(".hero >> text=Open a save")]);
+await fc.setFiles(sample);
+await page.waitForSelector(".row.cols-units:not(.add-row)", { timeout: 60000 });
+const n0 = await page.evaluate(() => S.info.summary.units);
+await waitImgs();
+await shot("31-web-phone-units");
+await page.click(".add-row");
+await page.waitForSelector(".modal .card");
+await page.fill(".modal .search input", "Rain");
+await page.waitForTimeout(700); await waitImgs();
+await shot("32-web-phone-picker");
+await page.click(".modal .grid .card >> nth=0", { position: { x: 30, y: 60 } });
+await page.waitForTimeout(800);
+await page.click(".modal .grid .card >> nth=0 >> .infobtn");
+await page.waitForSelector(".det-stats");
+await page.waitForTimeout(500); await waitImgs();
+await shot("33-web-phone-details");
+await page.keyboard.press("Escape"); await page.waitForTimeout(300);
+await page.keyboard.press("Escape"); await page.waitForTimeout(600);
+const n1 = await page.evaluate(() => S.info.summary.units);
+console.log("units", n0, "->", n1, "NEW row:", !!(await page.$(".row.is-new")));
+// gil +1M on the profile tab
+await page.click(".tab >> text=Profile");
+await page.waitForTimeout(600);
+const gilBtn = await page.$("text=+1M");
+if (gilBtn) { await gilBtn.click(); await page.waitForTimeout(500); }
+await shot("34-web-phone-profile");
+const [dl] = await Promise.all([page.waitForEvent("download", { timeout: 60000 }), page.click('[data-act="save"]')]);
+await dl.saveAs(exportTo);
+console.log("downloaded", dl.suggestedFilename(), fs.statSync(exportTo).size, "bytes");
+console.log("gem/validation:", JSON.stringify(await page.evaluate(() => S.validation && { ok: S.validation.ok, errors: S.validation.errors.length, warnings: S.validation.warnings.length })));
+// desktop-size check of the same build
+await page.setViewportSize({ width: 1400, height: 900 });
+await page.click(".tab >> text=Units"); await page.waitForTimeout(800); await waitImgs();
+await shot("35-web-desktop-units");
+console.log("ERRORS:", JSON.stringify(errors));
+await browser.close();

@@ -1,0 +1,52 @@
+{
+ "units": {
+  "gl": 3053,
+  "jp": 638,
+  "cm": 246
+ },
+ "equipment": {
+  "gl": 3323,
+  "jp": 1123,
+  "cm": 1
+ },
+ "materia": {
+  "gl": 1359,
+  "jp": 472,
+  "cm": 1
+ },
+ "items": {
+  "gl": 4912,
+  "cm": 70,
+  "jp": 235
+ },
+ "important": {
+  "gl": 606,
+  "jp": 2
+ },
+ "vision_cards": {
+  "gl": 159,
+  "jp": 225,
+  "cm": 1
+ },
+ "espers": {
+  "gl": 21
+ },
+ "units_named_playable_by_src": {
+  "gl": 3052,
+  "jp": 584,
+  "cm": 246
+ },
+ "unit_art": {
+  "own": 3680,
+  "stand_in": 63,
+  "none": 194
+ },
+ "community_unit_art": {
+  "own": 1,
+  "stand_in": 53,
+  "total": 246
+ },
+ "awakening_steps": 1926,
+ "conversion_rows": 1847,
+ "nv_plus_forms": 251
+}

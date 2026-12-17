@@ -1,0 +1,24 @@
+import { chromium } from "playwright-core";
+const b = await chromium.launch({ executablePath: "/usr/bin/google-chrome", args: ["--no-sandbox"] });
+const ctx = await b.newContext({ viewport: { width: 412, height: 860 }, isMobile: true, hasTouch: true });
+const page = await ctx.newPage();
+await page.addInitScript(() => localStorage.setItem("forge.tourDone","true"));
+await page.goto("http://127.0.0.1:8766/");
+await page.waitForSelector(".hero", { timeout: 180000 });
+const [fc] = await Promise.all([page.waitForEvent("filechooser"), page.click(".hero >> text=Open a save")]);
+await fc.setFiles("/tmp/uitest/save/Rain.json");
+await page.waitForSelector(".row.cols-units:not(.add-row)", { timeout: 120000 });
+await page.waitForTimeout(800);
+await page.click(".add-row");
+await page.waitForSelector(".pick-filters"); await page.waitForTimeout(1500);
+await page.evaluate(() => { document.querySelector(".grid").scrollTop = 600; });
+await page.waitForTimeout(500);
+await page.screenshot({path:"/tmp/pick/after-412-scrolled.png"});
+console.log(await page.evaluate(() => document.querySelector(".pick-grid-wrap").className));
+// reset check
+await page.click(".filters-btn"); await page.click(".pick-more >> text=NV-A"); await page.waitForTimeout(400);
+console.log("badge before reset:", await page.textContent(".fb-badge"));
+await page.click(".reset-link"); await page.waitForTimeout(400);
+console.log("badge after reset:", await page.$(".fb-badge"), await page.textContent("#pickCount"));
+await page.screenshot({path:"/tmp/pick/after-412-reset.png"});
+await b.close();

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Exvius Save Forge</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/static/favicon-32.png?v=__VERSION__" type="image/png" sizes="32x32"><link rel="icon" href="/static/favicon-16.png?v=__VERSION__" type="image/png" sizes="16x16"><link rel="apple-touch-icon" href="/static/apple-touch-icon-180.png?v=__VERSION__">
+<meta property="og:title" content="Exvius Save Forge"><meta property="og:description" content="A free visual save editor for Exvius Offline. Runs in your browser; your save never leaves your device."><meta property="og:image" content="https://exvius-save-forge.pages.dev/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/static/styles.css?v=__VERSION__">
+<script>window.FORGE = {token: "__TOKEN__", version: "__VERSION__"};</script>
+</head>
+<body>
+<div id="bg"><div class="aurora a1"></div><div class="aurora a2"></div><div class="stars"></div></div>
+<header id="top">
+  <div class="brand">
+    <img src="/static/crystal-128.png?v=__VERSION__" srcset="/static/crystal-256.png?v=__VERSION__ 2x" alt="" class="logo">
+    <div class="brand-text"><div class="title">Exvius Save Forge</div><div class="sub">Visual save editor for Exvius Offline</div></div>
+  </div>
+  <div class="file-chip" id="fileChip" title="">No save open</div>
+  <div class="actions">
+    <button class="btn" data-act="open" data-short="Open" title="Open a save file (Ctrl+O)"><i class="ic ic-open"></i><span>Open</span></button>
+    <button class="btn gold" data-act="save" data-short="Save" title="Save: check the file and write the new save (Ctrl+S)"><i class="ic ic-save"></i><span>Save</span></button>
+    <button class="btn" data-act="saveas" data-short="Save as" title="Save as a new file (keeps the original)"><i class="ic ic-saveas"></i><span>Save As</span></button>
+    <span class="sep"></span>
+    <button class="btn crystal" data-act="equip" data-short="Old box" title="Bring back your old FFBE Global box from an FFBE Equip export"><i class="ic ic-import"></i><span>Import old box</span></button>
+    <button class="btn" data-act="phone" data-short="Phone" title="Copy saves to and from your phone over USB (needs ADB)"><i class="ic ic-phone"></i><span>Phone</span></button>
+    <span class="sep"></span>
+    <button class="btn" data-act="undo" data-short="Undo" title="Undo the last change (Ctrl+Z)"><i class="ic ic-undo"></i><span>Undo</span></button>
+    <button class="btn" data-act="redo" data-short="Redo" title="Redo (Ctrl+Y)"><i class="ic ic-redo"></i><span>Redo</span></button>
+    <button class="btn help" data-act="help" data-short="Help" title="Help: guides, glossary and the quick tour"><i class="ic ic-help"></i><span>Help</span></button>
+    <button class="gem" id="gem" title="Save check: green means safe to load"><span class="gem-core"></span><span class="gem-label">Check</span></button>
+  </div>
+</header>
+<nav id="side"></nav>
+<main id="main"></main>
+<footer id="foot">
+  <span id="status">Ready.</span>
+  <span class="credit">Unofficial fan tool for <a href="https://github.com/Elvlin/exvius-offline" target="_blank" rel="noopener">Exvius Offline by Elvlin</a>. Not affiliated with Square Enix or gumi. FINAL FANTASY BRAVE EXVIUS © SQUARE ENIX (crystal art included). Art loads from public fan archives. More from sinzero311: <a href="https://visions-of-lapis.pages.dev" target="_blank" rel="noopener">Visions of Lapis</a>.</span>
+</footer>
+<div id="modalRoot"></div>
+<div id="toasts"></div>
+<input type="file" id="filePick" accept=".json,.zip" hidden>
+<input type="file" id="equipPick" accept=".json,.zip" multiple hidden>
+<script src="/static/app.js?v=__VERSION__"></script>
+</body>
+</html>

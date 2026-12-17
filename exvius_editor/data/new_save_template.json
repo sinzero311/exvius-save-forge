@@ -1,0 +1,364 @@
+{
+ "version": 2,
+ "meta": {
+  "slot": "default",
+  "created_utc": "",
+  "client_build": "ver.9.0.0",
+  "overlay": [],
+  "note": "",
+  "offline_started": true
+ },
+ "identity": {
+  "user_id": "100000001",
+  "handle_name": "Rain"
+ },
+ "rank": {
+  "level": 1,
+  "exp": 0,
+  "nrg": 41,
+  "nrg_regen_anchor_utc": "2026-12-15T03:17:33Z",
+  "last_up": null
+ },
+ "currencies": {
+  "lapis_free": 0,
+  "lapis_paid": 0,
+  "gil": 0,
+  "friend_point": 0
+ },
+ "profile": {
+  "serial_login_count": 0,
+  "player_emblem_id": 0,
+  "message": "",
+  "decorate_home_vc_id": "",
+  "gift_id": 0,
+  "owned_emblems": []
+ },
+ "emblem_event": {
+  "campaign": "",
+  "milestones": {},
+  "mailed": []
+ },
+ "counts": {
+  "unit": 2,
+  "storage": 0,
+  "friend": 0,
+  "equip_item": 0,
+  "item": 0,
+  "materia": 0,
+  "material_item": 0
+ },
+ "orbs": {
+  "clsm": {
+   "point": 10,
+   "anchor_utc": null
+  },
+  "event": {
+   "point": 10,
+   "anchor_utc": null
+  },
+  "equip_grow": {
+   "point": 10,
+   "anchor_utc": null
+  },
+  "tfa": {
+   "point": 10,
+   "anchor_utc": null
+  }
+ },
+ "roster": [
+  {
+   "instance_id": "1797304652990",
+   "master_id": "100000102",
+   "level": 1,
+   "exp": 0,
+   "total_exp": 0,
+   "lb_exp": 0,
+   "nv_ex_level": 0,
+   "guest": 0,
+   "storage_state": 0,
+   "favourite": 0,
+   "granted_rarity": null,
+   "first_get_unit_id": null,
+   "lb_level": 1,
+   "equipment": {
+    "1": "302000100",
+    "2": "0",
+    "3": "404000200",
+    "4": "406000100",
+    "5": "409000100",
+    "6": "0"
+   },
+   "materia": [
+    "0"
+   ],
+   "vision_card": "",
+   "affinity_points": [
+    "",
+    ""
+   ],
+   "affinity_info": [
+    "",
+    ""
+   ]
+  },
+  {
+   "instance_id": "1797304652991",
+   "master_id": "100000202",
+   "level": 1,
+   "exp": 0,
+   "total_exp": 0,
+   "lb_exp": 0,
+   "nv_ex_level": 0,
+   "guest": 0,
+   "storage_state": 0,
+   "favourite": 0,
+   "granted_rarity": null,
+   "first_get_unit_id": null,
+   "lb_level": 1,
+   "equipment": {
+    "1": "302000100",
+    "2": "0",
+    "3": "404000200",
+    "4": "406000100",
+    "5": "409000100",
+    "6": "0"
+   },
+   "materia": [
+    "0",
+    "0"
+   ],
+   "vision_card": "",
+   "affinity_points": [
+    "",
+    ""
+   ],
+   "affinity_info": [
+    "",
+    ""
+   ]
+  }
+ ],
+ "vision_cards": [],
+ "party": {
+  "active_deck": 0,
+  "decks": [
+   {
+    "id": 0,
+    "name": "Party 1",
+    "members": [
+     {
+      "member_type": 1,
+      "disp_order": 0,
+      "instance_id": "1797304652991"
+     },
+     {
+      "member_type": 0,
+      "disp_order": 1,
+      "instance_id": "1797304652990"
+     }
+    ]
+   },
+   {
+    "id": 1,
+    "name": "Party 2",
+    "members": [
+     {
+      "member_type": 1,
+      "disp_order": 0,
+      "instance_id": "1797304652991"
+     },
+     {
+      "member_type": 0,
+      "disp_order": 1,
+      "instance_id": "1797304652990"
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "name": "Party 3",
+    "members": [
+     {
+      "member_type": 1,
+      "disp_order": 0,
+      "instance_id": "1797304652991"
+     },
+     {
+      "member_type": 0,
+      "disp_order": 1,
+      "instance_id": "1797304652990"
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "name": "Party 4",
+    "members": [
+     {
+      "member_type": 1,
+      "disp_order": 0,
+      "instance_id": "1797304652991"
+     },
+     {
+      "member_type": 0,
+      "disp_order": 1,
+      "instance_id": "1797304652990"
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "name": "Party 5",
+    "members": [
+     {
+      "member_type": 1,
+      "disp_order": 0,
+      "instance_id": "1797304652991"
+     },
+     {
+      "member_type": 0,
+      "disp_order": 1,
+      "instance_id": "1797304652990"
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "name": "Party 6",
+    "members": [
+     {
+      "member_type": 1,
+      "disp_order": 0,
+      "instance_id": "1797304652991"
+     },
+     {
+      "member_type": 0,
+      "disp_order": 1,
+      "instance_id": "1797304652990"
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "name": "Party 7",
+    "members": [
+     {
+      "member_type": 1,
+      "disp_order": 0,
+      "instance_id": "1797304652991"
+     },
+     {
+      "member_type": 0,
+      "disp_order": 1,
+      "instance_id": "1797304652990"
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "name": "Party 8",
+    "members": [
+     {
+      "member_type": 1,
+      "disp_order": 0,
+      "instance_id": "1797304652991"
+     },
+     {
+      "member_type": 0,
+      "disp_order": 1,
+      "instance_id": "1797304652990"
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "name": "Party 9",
+    "members": [
+     {
+      "member_type": 1,
+      "disp_order": 0,
+      "instance_id": "1797304652991"
+     },
+     {
+      "member_type": 0,
+      "disp_order": 1,
+      "instance_id": "1797304652990"
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "name": "Party 10",
+    "members": [
+     {
+      "member_type": 1,
+      "disp_order": 0,
+      "instance_id": "1797304652991"
+     },
+     {
+      "member_type": 0,
+      "disp_order": 1,
+      "instance_id": "1797304652990"
+     }
+    ]
+   }
+  ]
+ },
+ "inventory": {
+  "items": [],
+  "carry_items": [],
+  "equipment": []
+ },
+ "mailbox": [],
+ "login_bonus": {
+  "month": "",
+  "day": 0,
+  "last_advance": ""
+ },
+ "catchup": {
+  "total_login_days": 0,
+  "last_advance": "",
+  "serial_days": 0,
+  "ladder_bit": 0,
+  "ladder_tier": 0,
+  "campaign_id": "",
+  "campaign_day": 0,
+  "welcome_done": false,
+  "granted": []
+ },
+ "anniversary": {
+  "last_issued": "",
+  "issued_total": 0
+ },
+ "progress": {
+  "switches": {},
+  "cleared_missions": [],
+  "cleared_challenges": {},
+  "paid_challenges": {}
+ },
+ "beasts": [],
+ "beast_decks": {},
+ "gacha": {
+  "last_result": null,
+  "last_pull": null,
+  "user_banners": {},
+  "step": {},
+  "select": {},
+  "panel": {},
+  "box": {},
+  "guaranteed_slots": []
+ },
+ "records": {},
+ "notices": {},
+ "quest_progress": {
+  "counters": {},
+  "scopes": {},
+  "audit": []
+ },
+ "daily_quest": {
+  "day": "",
+  "set": [],
+  "pools": [],
+  "resets": 0
+ }
+}
