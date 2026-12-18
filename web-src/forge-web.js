@@ -1,7 +1,7 @@
 /* Exvius Save Forge, web edition: runs the editor's own Python (model + validator) in the page with Pyodide.
    Saves never leave the device: files are read with a file picker and handed back as downloads. */
 (function () {
-  const VERSION = "1.0.10";
+  const VERSION = "1.0.11";
   const apk = typeof window.ForgeAndroid !== "undefined";
   window.FORGE = { token: "web", version: VERSION, web: true, apk };
   const realFetch = window.fetch.bind(window);

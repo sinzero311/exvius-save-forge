@@ -272,6 +272,38 @@ async function checkConnection() {
 function startConnectionWatch() { CONN_TIMER = setTimeout(checkConnection, 10000); }
 
 /* ------------------------------------------------------------------ chrome */
+/* v1.0.11 phone: show the Advanced tabs as normal pills in the same slim tab strip (works in every WebView) */
+const PHONE_NAV = window.matchMedia ? matchMedia("(max-width: 820px)") : null;
+function flattenAdvForPhone(side, adv) {
+  if (!PHONE_NAV) return;
+  const apply = () => {
+    const sum = adv.querySelector("summary");
+    if (PHONE_NAV.matches) {
+      if (!adv.classList.contains("flat")) {
+        adv.classList.add("flat");
+        let after = adv;
+        for (const b of [...adv.querySelectorAll(":scope > .tab")]) { side.insertBefore(b, after.nextSibling); after = b; }
+        if (sum) sum.onclick = e => { e.preventDefault(); adv.classList.toggle("shut"); setPref("advOpen", !adv.classList.contains("shut")); sync(); };
+      }
+      adv.open = true;
+      adv.classList.toggle("shut", !advTabs().some(t => t.id === S.tab) && !pref("advOpen", false));
+    } else if (adv.classList.contains("flat")) {
+      adv.classList.remove("flat", "shut");
+      if (sum) sum.onclick = () => setTimeout(() => setPref("advOpen", adv.open), 0);
+      for (const b of [...side.querySelectorAll(":scope > .tab.adv-tab")]) adv.append(b);
+    }
+    sync();
+  };
+  const sync = () => {
+    let n = adv.nextSibling;
+    while (n && n.classList && n.classList.contains("adv-tab")) { n.classList.toggle("adv-hide", PHONE_NAV.matches && adv.classList.contains("shut")); n = n.nextSibling; }
+  };
+  for (const b of adv.querySelectorAll(":scope > .tab")) b.classList.add("adv-tab");
+  adv._apply = apply;
+  apply();
+}
+if (PHONE_NAV) PHONE_NAV.addEventListener("change", () => { const adv = document.querySelector("#side .adv-group"); if (adv && adv._apply) adv._apply(); });
+
 function renderSide() {
   const side = $("#side");
   side.innerHTML = "";
@@ -291,6 +323,7 @@ function renderSide() {
       h("span", { class: "ti", html: icon(t.icon) }), h("span", { class: "tl" }, t.label)));
   }
   side.append(adv);
+  flattenAdvForPhone(side, adv);
   if (sum) {
     const pct = Math.min(100, Math.round(100 * sum.units / sum.roster_soft_limit));
     side.append(h("div", { class: "side-card" },
@@ -423,7 +456,7 @@ function renderPage() {
     tools.push(h("button", { class: "btn", id: "eqDir", title: "Flip ascending / descending", onclick: e => { S.edir = -(S.edir || -1); e.currentTarget.textContent = S.edir < 0 ? "↓ High first" : "↑ Low first"; renderList(); } }, (S.edir || -1) < 0 ? "↓ High first" : "↑ Low first"));
   }
   main.append(pageHead(title, sub, tools));
-  const filters = h("div", { style: { padding: "0 24px 8px" } });
+  const filters = h("div", { class: "filters", style: { padding: "0 24px 8px" } });
   if (t === "units") filters.append(chipRow([["all", "All"], ["7", "7★"], ["nv", "NV & NV-A"], ["base", "Base"], ["party", "In a party"], ["tmr", "TMR not done"]], S.chip, v => { S.chip = v; S.renderN = 60; renderPage(); }));
   if (t === "items") filters.append(chipRow([["item", "Items & Materials"], ["important", "Tickets & Keys"]], S.itemKind, async v => { S.itemKind = v; S.renderN = 60; await refresh(); }, "c"));
   if (filters.childNodes.length) main.append(filters);

@@ -42,6 +42,12 @@ It does not work with other games or with saves from different projects.
 | ![Profile and Rank EXP](docs/screenshots/Profile-and-Rank-EXP.png) | ![Raw save file](docs/screenshots/Raw-Save-File.png) |
 | ![Backups](docs/screenshots/Backups.png) | ![Game names](docs/screenshots/Game-Names.png) |
 
+## What's new in v1.0.11
+
+- **Phone:** the row of tabs at the top (Units, Equipment, Materia...) now stays one slim row, even when the Advanced group is open. Before, opening Advanced stretched those tabs into tall boxes that took up about a third of the screen.
+- **Phone:** the title, search and filter area is tighter, so your units start higher on the screen.
+- Clear gold borders around each section (top buttons, tabs, search and filters, and every unit or item row) so it is easy to see where one section ends and the next begins.
+
 ## What's new in v1.0.10
 
 - **Windows app:** the editor no longer loses its connection while a file picker is open.

@@ -1,5 +1,5 @@
 /* Caches the app shell, the Python engine and icons so repeat visits are fast and work offline. */
-const SHELL = "forge-shell-v1.0.10";
+const SHELL = "forge-shell-v1.0.11";
 const ART = "forge-art-v1";
 self.addEventListener("install", e => self.skipWaiting());
 self.addEventListener("activate", e => e.waitUntil((async () => {

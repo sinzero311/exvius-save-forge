@@ -11,7 +11,7 @@ cd $A && rm -rf build && mkdir -p build/classes build/assets
 python3 $ROOT/tools/build_web.py build/assets/site >/dev/null
 rm -f build/assets/site/sw.js build/assets/site/_headers
 $BT/aapt2 compile --dir res -o build/res.zip
-$BT/aapt2 link -o build/base.apk -I $AJ --manifest AndroidManifest.xml -A build/assets build/res.zip --min-sdk-version 26 --target-sdk-version 34 --version-code 11 --version-name 1.0.10
+$BT/aapt2 link -o build/base.apk -I $AJ --manifest AndroidManifest.xml -A build/assets build/res.zip --min-sdk-version 26 --target-sdk-version 34 --version-code 12 --version-name 1.0.11
 javac -source 11 -target 11 -classpath $AJ -d build/classes $(find src -name '*.java') 2>&1 | grep -v "bootstrap\|warning" || true
 $BT/d8 --min-api 26 --lib $AJ --output build $(find build/classes -name '*.class')
 cp build/base.apk build/unsigned.apk && python3 -c "import zipfile;z=zipfile.ZipFile('build/unsigned.apk','a');z.write('build/classes.dex','classes.dex');z.close()"
