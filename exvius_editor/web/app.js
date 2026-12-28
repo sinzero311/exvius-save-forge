@@ -1968,3 +1968,23 @@ function creditsBlock() {
     ", the offline preservation project. Fan-made and free, not affiliated with Square Enix or gumi. FINAL FANTASY BRAVE EXVIUS, its names, data and art © SQUARE ENIX / gumi. FINAL FANTASY BRAVE EXVIUS crystal art © SQUARE ENIX. Unit and item art loads from public fan archives.",
     h("div", { class: "more-from" }, "More from sinzero311: ", h("a", { href: "https://visions-of-lapis.pages.dev", target: "_blank", rel: "noopener" }, "Visions of Lapis"), ", an FF Resonance guide."));
 }
+
+/* EXVIUS_FORGE_BRIDGE_V3 */
+if (window.parent && window.parent !== window) {
+  window.addEventListener("message", function (ev) {
+    if (ev.origin !== window.location.origin) return;
+    if (ev.data && ev.data.type === "EXVIUS_FORGE_CMD" && ev.data.cmd === "open-save") {
+      var btn = document.getElementById("btn-open") || document.querySelector("[data-action='open']");
+      if (btn) btn.click();
+    }
+  });
+  setInterval(function () {
+    try {
+      var fn = document.querySelector(".save-name, #save-name, #file-name");
+      var filename = fn ? (fn.textContent || "").trim() : null;
+      if (filename && filename.length > 1 && filename !== "No save loaded") {
+        window.parent.postMessage({ type: "SAVE_FORGE_STATUS", filename: filename, rank: null, unitCount: null }, window.location.origin);
+      }
+    } catch (_) {}
+  }, 2500);
+}

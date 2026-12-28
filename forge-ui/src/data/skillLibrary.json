@@ -1,0 +1,2514 @@
+[
+ {
+  "id": "771110051",
+  "name": "Acme Lab Proving Ground",
+  "desc": "[Ally Field] Deploy a field that boosts fire/ice/lightning/water/wind/earth/light/dark physical and magic damage [Enemy Field] Deploy a field that reduces fire/ice/lightning/water/wind/earth/light/dark resistance",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "field",
+   "imperil",
+   "magic"
+  ],
+  "mp": "300"
+ },
+ {
+  "id": "771000308",
+  "name": "All Together Now",
+  "desc": "All allies: Boost ATK/DEF/MAG/SPR",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff"
+  ],
+  "mp": "300"
+ },
+ {
+  "id": "771000507",
+  "name": "Anchor Toss",
+  "desc": "All enemies: Deal physical damage",
+  "family": "Bolting Strike",
+  "familyId": "22",
+  "tags": [
+   "chain",
+   "physical"
+  ],
+  "mp": "120"
+ },
+ {
+  "id": "771000920",
+  "name": "Anti-Infantry Drill",
+  "desc": "One ally: Boost physical damage against humans One ally: Boost magic damage against humans",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff",
+   "magic",
+   "physical"
+  ],
+  "mp": "300"
+ },
+ {
+  "id": "771000921",
+  "name": "Anti-Infantry Drill [Dual]",
+  "desc": "One ally: Boost physical damage against humans One ally: Boost magic damage against humans Self: Boost physical damage against humans Self: Boost magic damage against humans",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff",
+   "magic",
+   "physical"
+  ],
+  "mp": "300"
+ },
+ {
+  "id": "771030005",
+  "name": "Any-Foe Slapstick I",
+  "desc": "Boost physical/magic damage against all 12 races: 100%",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "magic"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771000907",
+  "name": "Armor-Piercing Bolt",
+  "desc": "One enemy: Reduce DEF/SPR",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "break"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771800007",
+  "name": "Arriba Uppercut",
+  "desc": "Deal partial unmitigated damage and reduce lightning resistance for one enemy",
+  "family": "4",
+  "familyId": "4",
+  "tags": [
+   "chain",
+   "imperil",
+   "mitigation"
+  ],
+  "mp": "54"
+ },
+ {
+  "id": "771800040",
+  "name": "Arriba Uppercut",
+  "desc": "Deal partial unmitigated damage and reduce lightning resistance for one enemy",
+  "family": "4",
+  "familyId": "4",
+  "tags": [
+   "chain",
+   "imperil",
+   "mitigation"
+  ],
+  "mp": "54"
+ },
+ {
+  "id": "771690006",
+  "name": "Austin's Instinct",
+  "desc": "Dragon Death Spirit Killer (Physical Magic): 100%",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "killer"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771000915",
+  "name": "Back on Your Feet",
+  "desc": "All allies: Revive from KO",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "revive"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771730027",
+  "name": "Bagpipe Wallop",
+  "desc": "Deal water damage to one enemy, boost water resistance for all allies, boost own ATK, and boost damage of certain abilities",
+  "family": "5",
+  "familyId": "5",
+  "tags": [
+   "chain",
+   "imperil"
+  ],
+  "mp": "45"
+ },
+ {
+  "id": "771720013",
+  "name": "Bearhug Jab",
+  "desc": "(One use every 2 turns) Damage and reduce earth resistance for one enemy",
+  "family": "3",
+  "familyId": "3",
+  "tags": [
+   "chain",
+   "imperil"
+  ],
+  "mp": "65"
+ },
+ {
+  "id": "771720029",
+  "name": "Bearhug Jab",
+  "desc": "(One use every 2 turns) Damage and reduce earth resistance for one enemy",
+  "family": "3",
+  "familyId": "3",
+  "tags": [
+   "chain",
+   "imperil"
+  ],
+  "mp": "65"
+ },
+ {
+  "id": "771080022",
+  "name": "Blazing Sword Point - Fortify",
+  "desc": "Self: Reduce damage taken and fill LB gauge",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "lb",
+   "mitigation"
+  ],
+  "mp": "200"
+ },
+ {
+  "id": "771080020",
+  "name": "Blazing Sword Point - Safeguard",
+  "desc": "Self: Cover allies and reduce damage taken",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "cover",
+   "mitigation"
+  ],
+  "mp": "300"
+ },
+ {
+  "id": "771000516",
+  "name": "Bond with the Crew",
+  "desc": "Boost ATK by a flat 2000",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771000916",
+  "name": "Bond with the Squad",
+  "desc": "Boost LB damage by 50% [When dual-wielding] Boost equipment ATK by 100%",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "lb"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771852035",
+  "name": "Boulder Lift Jab",
+  "desc": "Damage and reduce ice resistance for one enemy",
+  "family": "23",
+  "familyId": "23",
+  "tags": [
+   "chain",
+   "imperil"
+  ],
+  "mp": "52"
+ },
+ {
+  "id": "771700008",
+  "name": "Brahma Bull Ward",
+  "desc": "Damage and reduce fire and ice resistance for one enemy",
+  "family": "Divine Ruination",
+  "familyId": "1",
+  "tags": [
+   "chain",
+   "imperil"
+  ],
+  "mp": "45"
+ },
+ {
+  "id": "771006334",
+  "name": "Bunghole!",
+  "desc": "Grant auto-revive to one ally",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "reraise",
+   "revive"
+  ],
+  "mp": "30"
+ },
+ {
+  "id": "771710017",
+  "name": "Cactus Rush",
+  "desc": "Deal wind damage and chance of inflicting confusion on all enemies, and boost earth resistance for all allies",
+  "family": "10",
+  "familyId": "10",
+  "tags": [
+   "chain",
+   "imperil"
+  ],
+  "mp": "48"
+ },
+ {
+  "id": "771030032",
+  "name": "Captain of the Deck",
+  "desc": "[Enemy field] Deploy a field that reduces lightning and wind resistance",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "field",
+   "imperil"
+  ],
+  "mp": "300"
+ },
+ {
+  "id": "771030033",
+  "name": "Captain of the Deck",
+  "desc": "Create an enemy field that reduces lightning/wind resistance",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "field",
+   "imperil"
+  ],
+  "mp": "300"
+ },
+ {
+  "id": "771090025",
+  "name": "Charged Bolt Zone",
+  "desc": "Create an ally field that boosts physical and magic lightning damage",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "field"
+  ],
+  "mp": "300"
+ },
+ {
+  "id": "771020008",
+  "name": "Claw Shield Guard",
+  "desc": "Reduce damage taken for all allies",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "mitigation"
+  ],
+  "mp": "24"
+ },
+ {
+  "id": "771100018",
+  "name": "Corner Man's Salts",
+  "desc": "Apply recovery effects",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "cover"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771000606",
+  "name": "Cover the Squad",
+  "desc": "Self: Enable cover against physical, magic, and other damage Self: Reduce damage taken All allies: Fill LB gauge",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "cover",
+   "lb",
+   "mitigation"
+  ],
+  "mp": "400"
+ },
+ {
+  "id": "771060037",
+  "name": "Covering Fire I",
+  "desc": "Boost ATK, DEF, MAG, and SPR, reduce damage taken, and reduce physical damage taken for all allies, and chance of temporarily guarding allies against physical damage",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff",
+   "cover",
+   "mitigation",
+   "physical"
+  ],
+  "mp": "150"
+ },
+ {
+  "id": "771000902",
+  "name": "Crossbow Bolt - Fire",
+  "desc": "One enemy: Deal fire physical damage One enemy: Reduce fire resistance Self: Remove some status effects Self: Add fire element to physical attacks",
+  "family": "Absolute Mirror of Equity",
+  "familyId": "2",
+  "tags": [
+   "chain",
+   "imperil",
+   "physical"
+  ],
+  "mp": "150"
+ },
+ {
+  "id": "771000903",
+  "name": "Crossbow Bolt - Ice",
+  "desc": "1 enemy: Deal ice physical damage 1 enemy: Reduce ice resistance Self: Remove certain status effects Self: Add ice element to physical attacks",
+  "family": "Absolute Mirror of Equity",
+  "familyId": "2",
+  "tags": [
+   "chain",
+   "imperil",
+   "physical"
+  ],
+  "mp": "150"
+ },
+ {
+  "id": "771000901",
+  "name": "Crossbow Bolt - Lightning",
+  "desc": "One enemy: Deal lightning physical damage One enemy: Reduce lightning resistance Self: Remove certain status effects Self: Add lightning element to physical attacks",
+  "family": "Absolute Mirror of Equity",
+  "familyId": "2",
+  "tags": [
+   "chain",
+   "imperil",
+   "physical"
+  ],
+  "mp": "150"
+ },
+ {
+  "id": "771000904",
+  "name": "Crossbow Bolt - Wind",
+  "desc": "One enemy: Deal wind physical damage One enemy: Reduce wind resistance Self: Remove certain status effects Self: Add wind element to physical attacks",
+  "family": "Absolute Mirror of Equity",
+  "familyId": "2",
+  "tags": [
+   "chain",
+   "imperil",
+   "physical"
+  ],
+  "mp": "150"
+ },
+ {
+  "id": "771001012",
+  "name": "Dazzling Display",
+  "desc": "Change elemental resistance Create a battle field effect Fill LB gauge Boost LB fill rate",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "field",
+   "imperil",
+   "lb"
+  ],
+  "mp": "100"
+ },
+ {
+  "id": "771670014",
+  "name": "Deadman Wave",
+  "desc": "Deal partial unmitigated damage and reduce dark resistance for one enemy",
+  "family": "Divine Ruination",
+  "familyId": "1",
+  "tags": [
+   "chain",
+   "imperil",
+   "mitigation"
+  ],
+  "mp": "45"
+ },
+ {
+  "id": "771670038",
+  "name": "Deadman Wave",
+  "desc": "Deal partial unmitigated damage and reduce dark resistance for one enemy",
+  "family": "Divine Ruination",
+  "familyId": "1",
+  "tags": [
+   "chain",
+   "imperil",
+   "mitigation"
+  ],
+  "mp": "45"
+ },
+ {
+  "id": "771670039",
+  "name": "Deadman Wave",
+  "desc": "Deal partial unmitigated damage and reduce dark resistance for one enemy",
+  "family": "Divine Ruination",
+  "familyId": "1",
+  "tags": [
+   "chain",
+   "imperil",
+   "mitigation"
+  ],
+  "mp": "40"
+ },
+ {
+  "id": "771000305",
+  "name": "Deckhand's Cheer",
+  "desc": "1 ally: Boost physical damage against humans and reapers 1 ally: Boost magic damage against humans and reapers Self: Boost physical damage against humans and reapers Self: Boost magic damage against humans and reapers",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff",
+   "magic",
+   "physical"
+  ],
+  "mp": "250"
+ },
+ {
+  "id": "771030045",
+  "name": "Deckhand's Pep Talk",
+  "desc": "1 ally: Boost physical damage against humans and reapers 1 ally: Boost magic damage against humans and reapers Self: Boost physical damage against humans and reapers Self: Boost magic damage against humans and reapers",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff",
+   "magic",
+   "physical"
+  ],
+  "mp": "250"
+ },
+ {
+  "id": "771854041",
+  "name": "Devoted Whirl",
+  "desc": "Deal light damage to one enemy",
+  "family": "17",
+  "familyId": "17",
+  "tags": [
+   "chain"
+  ],
+  "mp": "45"
+ },
+ {
+  "id": "771000609",
+  "name": "Disarming Shot",
+  "desc": "One enemy: Reduce sword/large sword/gun resistance",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "imperil"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771104002",
+  "name": "Double Time March",
+  "desc": "Boost accuracy of some physical attacks and fill LB gauge for all allies",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "heal",
+   "lb"
+  ],
+  "mp": "100"
+ },
+ {
+  "id": "771060004",
+  "name": "Draw Their Fire II",
+  "desc": "Temporarily increase chance of being targeted and reduce damage taken",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "mitigation"
+  ],
+  "mp": "75"
+ },
+ {
+  "id": "771120017",
+  "name": "Eternian Defense Tactics",
+  "desc": "Fills the LB gauge each turn and gives status ailment, stat break and element resistance (passive).",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "break",
+   "cleanse",
+   "imperil",
+   "lb"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771001403",
+  "name": "Etherian Dawn",
+  "desc": "Boost DEF and SPR by 500, boost damage for various chains by 200%, and fill LB gauge and activate barrier for caster and fill morale gauge at the beginning of battle",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "barrier",
+   "buff",
+   "lb"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771140010",
+  "name": "Etherian Dawn",
+  "desc": "Boost DEF and SPR by 500, boost damage for various chains by 200%, and fill LB gauge and activate barrier for caster and fill morale gauge at the beginning of battle",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "barrier",
+   "buff",
+   "lb"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771090008",
+  "name": "Field Agent Focus II",
+  "desc": "Recover MP each turn: 8%",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "cover",
+   "field"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771000913",
+  "name": "Field Briefing",
+  "desc": "One ally: Boost ATK/DEF/MAG/SPR Self: Boost ATK/DEF/MAG/SPR",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff",
+   "field"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771060010",
+  "name": "Field Commander's Grit",
+  "desc": "Boost ATK and DEF by a flat 500",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff",
+   "field"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771094005",
+  "name": "Field Medic Kit",
+  "desc": "Restore HP and gradually restore HP for all allies",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "field",
+   "heal"
+  ],
+  "mp": "25"
+ },
+ {
+  "id": "771000918",
+  "name": "Field Medic's Resilience",
+  "desc": "Boost poison/blind/confusion/petrification resistance by 100% Boost charm resistance by 100%",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "field",
+   "imperil"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771060002",
+  "name": "Field Rations II",
+  "desc": "Restore MP by 8% every turn",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "field"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771060025",
+  "name": "Field Requisition",
+  "desc": "Self: Enable certain abilities Self: Enable certain abilities Self: Enable certain abilities Self: Enable certain abilities",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "field"
+  ],
+  "mp": "100"
+ },
+ {
+  "id": "771090033",
+  "name": "Field Training Notes",
+  "desc": "1 ally: Boost ATK/DEF/MAG/SPR Self: Boost ATK/DEF/MAG/SPR",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff",
+   "field"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771160008",
+  "name": "Fire! Fire!",
+  "desc": "Raises element damage and fills the LB gauge (1 use per battle).",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "lb",
+   "revive"
+  ],
+  "mp": "150"
+ },
+ {
+  "id": "771094002",
+  "name": "Flare Bolt",
+  "desc": "All enemies: Reduce physical accuracy All enemies: Inflict blind",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "heal"
+  ],
+  "mp": "60"
+ },
+ {
+  "id": "771060034",
+  "name": "Follow My Lead",
+  "desc": "Self: Cover allies against physical, magic, and other damage Self: Grant damage mitigation All allies: Fill LB gauge",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "cover",
+   "lb",
+   "mitigation"
+  ],
+  "mp": "400"
+ },
+ {
+  "id": "771480048",
+  "name": "Foot Clan Rally VI",
+  "desc": "All allies: Boost resistance to 5 status ailments All allies: Boost fire/earth resistance All allies except self: Boost dark resistance",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "cleanse",
+   "imperil"
+  ],
+  "mp": "250"
+ },
+ {
+  "id": "771000616",
+  "name": "Frontline Guardian",
+  "desc": "Boost HP by 300% + Boost DEF by 350% Boost static ATK by 1000 + Boost static DEF by 5500 Boost physical/magic damage against all 12 races by 100% [When equipped with 1 weapon] Boost equipment DEF by 300%",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff",
+   "magic"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771000911",
+  "name": "Full Combat Readiness",
+  "desc": "Consume 3000 LB gauge Self: Boost ATK, DEF, MAG, and SPR Self: Reduce damage taken Self: Restore HP each turn Self: Restore MP every turn",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff",
+   "heal",
+   "lb",
+   "mitigation"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771034003",
+  "name": "Full Steam Whistle",
+  "desc": "Boost accuracy of some physical attacks and fill LB gauge for all allies",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "heal",
+   "lb"
+  ],
+  "mp": "100"
+ },
+ {
+  "id": "771034007",
+  "name": "Galley Soup Break",
+  "desc": "Restore HP and gradually restore HP for all allies",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "heal"
+  ],
+  "mp": "25"
+ },
+ {
+  "id": "771846037",
+  "name": "Gear Spark Glow",
+  "desc": "Deal lightning damage that powers up with consecutive use and reduce lightning resistance for one enemy",
+  "family": "20",
+  "familyId": "20",
+  "tags": [
+   "chain",
+   "imperil"
+  ],
+  "mp": "62"
+ },
+ {
+  "id": "771846038",
+  "name": "Gear Spark Glow",
+  "desc": "Deal lightning damage that powers up with consecutive use and reduce lightning resistance for one enemy",
+  "family": "20",
+  "familyId": "20",
+  "tags": [
+   "chain",
+   "imperil"
+  ],
+  "mp": "62"
+ },
+ {
+  "id": "771846039",
+  "name": "Gear Spark Glow",
+  "desc": "Deal lightning damage that powers up with consecutive use and reduce lightning resistance for one enemy",
+  "family": "20",
+  "familyId": "20",
+  "tags": [
+   "chain",
+   "imperil"
+  ],
+  "mp": "62"
+ },
+ {
+  "id": "771846040",
+  "name": "Gear Spark Glow",
+  "desc": "Deal lightning damage that powers up with consecutive use and reduce lightning resistance for one enemy",
+  "family": "20",
+  "familyId": "20",
+  "tags": [
+   "chain",
+   "imperil"
+  ],
+  "mp": "62"
+ },
+ {
+  "id": "771850008",
+  "name": "Glade Anthem",
+  "desc": "Deal water magic damage, reduce ATK, DEF, MAG, and SPR, and chance of stopping all enemies",
+  "family": "13",
+  "familyId": "13",
+  "tags": [
+   "break",
+   "chain",
+   "magic"
+  ],
+  "mp": "80"
+ },
+ {
+  "id": "771260037",
+  "name": "Gorg Crown Rally V",
+  "desc": "All allies: Boost resistance to ATK/DEF/MAG/SPR reductions, stop, and charm All allies: Boost resistance to all 8 standard status ailments",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "cleanse",
+   "imperil"
+  ],
+  "mp": "300"
+ },
+ {
+  "id": "771260038",
+  "name": "Gorg Crown Rally V",
+  "desc": "All allies: Boost resistance to ATK/DEF/MAG/SPR reductions, stop/charm All allies: Boost resistance to 8 status ailments",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "cleanse",
+   "imperil"
+  ],
+  "mp": "300"
+ },
+ {
+  "id": "771260021",
+  "name": "Gorg Crown Smite",
+  "desc": "One enemy: Deal dark magic damage One enemy: Reduce dark resistance Self: Remove certain status effects Self: Add dark element to physical attacks",
+  "family": "Chaos Wave Awakened",
+  "familyId": "14",
+  "tags": [
+   "chain",
+   "imperil",
+   "magic"
+  ],
+  "mp": "150"
+ },
+ {
+  "id": "771080008",
+  "name": "Green Lion Whirl Shield I",
+  "desc": "All allies: Boost DEF and reduce damage",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff",
+   "mitigation"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771080009",
+  "name": "Green Lion Whirl Shield II",
+  "desc": "All allies: Boost ATK/DEF/SPR and reduce damage more",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff",
+   "mitigation"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771080010",
+  "name": "Green Lion Whirl Shield III",
+  "desc": "All allies: Boost ATK/DEF/SPR, reduce damage most and boost elemental damage",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff",
+   "mitigation"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771719007",
+  "name": "Groovy Combo",
+  "desc": "Deal water damage and chance of inflicting sleep on all enemies, and boost fire resistance for all allies",
+  "family": "11",
+  "familyId": "11",
+  "tags": [
+   "chain",
+   "imperil"
+  ],
+  "mp": "48"
+ },
+ {
+  "id": "771000808",
+  "name": "Guardian Formation",
+  "desc": "Change elemental resistance Resist status ailments Resist stat reductions Boost ATK/DEF/MAG/SPR",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff",
+   "cleanse",
+   "imperil"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771000512",
+  "name": "Hands Off My Pals",
+  "desc": "Self: Enable counters against physical attacks received by allies Self: Boost ATK Self: Boost certain abilities",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff"
+  ],
+  "mp": "99"
+ },
+ {
+  "id": "771710016",
+  "name": "Hardcore Combo",
+  "desc": "Deal water damage and chance of inflicting sleep on all enemies, and boost fire resistance for all allies",
+  "family": "11",
+  "familyId": "11",
+  "tags": [
+   "chain",
+   "imperil"
+  ],
+  "mp": "48"
+ },
+ {
+  "id": "771000506",
+  "name": "Haymaker - Earth",
+  "desc": "One enemy: Deal earth physical damage One enemy: Reduce earth resistance Self: Remove certain status effects Self: Add earth element to physical attacks",
+  "family": "Absolute Mirror of Equity",
+  "familyId": "2",
+  "tags": [
+   "chain",
+   "imperil",
+   "physical"
+  ],
+  "mp": "150"
+ },
+ {
+  "id": "771000505",
+  "name": "Haymaker - Water",
+  "desc": "One enemy: Deal water physical damage One enemy: Reduce water resistance Self: Remove some status effects Self: Add water element to physical attacks",
+  "family": "Absolute Mirror of Equity",
+  "familyId": "2",
+  "tags": [
+   "chain",
+   "imperil",
+   "physical"
+  ],
+  "mp": "150"
+ },
+ {
+  "id": "771000504",
+  "name": "Haymaker - Wind",
+  "desc": "One enemy: Deal wind physical damage One enemy: Reduce wind resistance Self: Remove certain status effects Self: Add wind element to physical attacks",
+  "family": "Absolute Mirror of Equity",
+  "familyId": "2",
+  "tags": [
+   "chain",
+   "imperil",
+   "physical"
+  ],
+  "mp": "150"
+ },
+ {
+  "id": "771790028",
+  "name": "Headbutt Wallop",
+  "desc": "Deal partial unmitigated damage and reduce earth resistance for one enemy",
+  "family": "3",
+  "familyId": "3",
+  "tags": [
+   "chain",
+   "imperil",
+   "mitigation"
+  ],
+  "mp": "45"
+ },
+ {
+  "id": "771852010",
+  "name": "Hefty's Limit Crest",
+  "desc": "Damage and reduce ice resistance for one enemy and boost LB gauge fill rate for self",
+  "family": "23",
+  "familyId": "23",
+  "tags": [
+   "chain",
+   "imperil",
+   "lb"
+  ],
+  "mp": "26"
+ },
+ {
+  "id": "771852009",
+  "name": "Hefty's Limit Surge",
+  "desc": "Damage and reduce light resistance for one enemy and fill own LB gauge",
+  "family": "17",
+  "familyId": "17",
+  "tags": [
+   "chain",
+   "imperil",
+   "lb"
+  ],
+  "mp": "26"
+ },
+ {
+  "id": "771160016",
+  "name": "Heh Heh",
+  "desc": "Raises damage of all elements (passive).",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "revive"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771160011",
+  "name": "Hey, Baby",
+  "desc": "Raises DEF and SPR and draws enemy attention for 5 turns (one use every 5 turns).",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "revive"
+  ],
+  "mp": "100"
+ },
+ {
+  "id": "771000604",
+  "name": "Hold Fast",
+  "desc": "Self: Remove ATK/DEF/MAG/SPR reductions Self: Boost ATK Self: Boost certain abilities Self: Enable certain abilities Self: Enable certain abilities",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff"
+  ],
+  "mp": "250"
+ },
+ {
+  "id": "771730028",
+  "name": "Hot Rod Fist Jab",
+  "desc": "Deal wind damage to one enemy, boost wind resistance for all allies, boost own ATK, and boost damage of certain abilities",
+  "family": "5",
+  "familyId": "5",
+  "tags": [
+   "chain",
+   "imperil"
+  ],
+  "mp": "45"
+ },
+ {
+  "id": "771104005",
+  "name": "Hydration Break",
+  "desc": "Restore HP and gradually restore HP for all allies",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "heal"
+  ],
+  "mp": "25"
+ },
+ {
+  "id": "771090031",
+  "name": "I'll Cover You",
+  "desc": "Self: Cover allies against physical, magic, and other attacks Self: Mitigate damage Self: Grant auto-revive",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "cover",
+   "mitigation",
+   "reraise",
+   "revive"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771000914",
+  "name": "I've Got Your Back",
+  "desc": "Self: Cover allies against physical, magic, and other damage Self: Reduce damage taken Self: Grant automatic revival",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "cover",
+   "mitigation"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771852034",
+  "name": "Iron Dumbbell Smash",
+  "desc": "Damage and reduce light resistance for one enemy",
+  "family": "17",
+  "familyId": "17",
+  "tags": [
+   "chain",
+   "imperil"
+  ],
+  "mp": "52"
+ },
+ {
+  "id": "771848022",
+  "name": "Keyhole Bane - Plant",
+  "desc": "Boost physical and magic damage against plants and reduce physical and magic damage dealt by plants for four turns for all allies, and after using I feel inspired! change to crazy killer art supplies - plants until next ",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "killer",
+   "magic"
+  ],
+  "mp": "46"
+ },
+ {
+  "id": "771848023",
+  "name": "Keyhole Bane - Stone",
+  "desc": "Boost physical and magic damage against stone monsters and reduce physical and magic damage dealt by stone monsters for four turns for all allies, and after using I feel inspired! change to crazy killer art supplies - st",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "killer",
+   "magic"
+  ],
+  "mp": "46"
+ },
+ {
+  "id": "771110019",
+  "name": "Lab Coat Head Start",
+  "desc": "Fill the caster’s Limit Burst gauge at the start of the first five turns and grant a 10,000,000 HP barrier for five turns at the start of battle",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "barrier",
+   "lb"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771710018",
+  "name": "Leather Mask Wallop",
+  "desc": "Chance of instantly KO'ing or dealing earth damage to all enemies, and boost lightning resistance for all allies",
+  "family": "30",
+  "familyId": "30",
+  "tags": [
+   "chain",
+   "imperil"
+  ],
+  "mp": "48"
+ },
+ {
+  "id": "771000818",
+  "name": "Leeching Blade",
+  "desc": "Damage all enemies, and other effects",
+  "family": "Absolute Mirror of Equity",
+  "familyId": "2",
+  "tags": [
+   "chain"
+  ],
+  "mp": "60"
+ },
+ {
+  "id": "771080006",
+  "name": "Lion Shield Wall",
+  "desc": "All allies: Boost a resistance and reduce damage taken Self: Cover allies",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "cover",
+   "imperil",
+   "mitigation"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771000803",
+  "name": "Lion Stance - Charge",
+  "desc": "Boost elemental damage Fill LB gauge Boost LB fill rate Limited uses per battle",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "lb"
+  ],
+  "mp": "150"
+ },
+ {
+  "id": "771000821",
+  "name": "Lion Stance - Fortify",
+  "desc": "Reduce damage taken Reduce physical damage taken Reduce magic damage taken Boost LB fill rate Limited uses per battle",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "break",
+   "magic",
+   "mitigation",
+   "physical"
+  ],
+  "mp": "200"
+ },
+ {
+  "id": "771000820",
+  "name": "Lion Stance - Safeguard",
+  "desc": "Cover allies Reduce damage taken Boost LB fill rate Limited uses per battle",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "cover",
+   "mitigation"
+  ],
+  "mp": "300"
+ },
+ {
+  "id": "771000613",
+  "name": "Lone Commander",
+  "desc": "Boost MP/ATK: 50% Boost LB damage: 50% [When wielding a single weapon with no shield] Boost equipment ATK: 100% [At start of battle] Activate a specific effect",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "lb"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771000605",
+  "name": "Marked Target",
+  "desc": "1 enemy: Reduce ATK, DEF, MAG, and SPR",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "break"
+  ],
+  "mp": "200"
+ },
+ {
+  "id": "771000709",
+  "name": "Master of the Katana",
+  "desc": "Boost ATK, DEF, MAG, and SPR when equipped with a katana",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771000304",
+  "name": "Memories of the River",
+  "desc": "Boost MP by 30% Boost LB damage by 50% [When single-wielding without a shield] Boost equipment ATK by 100%",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "lb"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771113001",
+  "name": "Midnight Lab Breakout",
+  "desc": "For two turns, boost ATK, DEF, MAG and SPR by 750%, Limit Burst damage by 300% and damage dealt by 45% for Player Created allies",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff",
+   "lb"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771113002",
+  "name": "Midnight Lab Breakout+",
+  "desc": "For two turns, boost ATK, DEF, MAG and SPR by 1500%, Limit Burst damage by 600% and damage dealt by 75% for Player Created allies",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff",
+   "lb"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771120006",
+  "name": "Mighty Physique",
+  "desc": "Raises stats by a fixed amount (passive).",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "revive"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771000705",
+  "name": "Mirror Strike - Black Blade",
+  "desc": "Damage one enemy, and other effects",
+  "family": "Absolute Mirror of Equity",
+  "familyId": "2",
+  "tags": [
+   "chain"
+  ],
+  "mp": "150"
+ },
+ {
+  "id": "771240045",
+  "name": "Moonlit Verse Remedy",
+  "desc": "Self: Take other-type fixed damage All allies other than caster: Revive from KO All allies other than caster: Restore HP All allies other than caster: Remove 8 status ailments All allies other than caster: Remove certain",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "cleanse",
+   "heal",
+   "revive"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771240046",
+  "name": "Moonlit Verse Remedy",
+  "desc": "Self: Take other-type fixed damage All allies other than caster: Revive from KO All allies other than caster: Restore HP All allies other than caster: Remove 8 status ailments All allies other than caster: Remove certain",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "cleanse",
+   "heal",
+   "revive"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771240016",
+  "name": "Moonlit Verse Remedy II",
+  "desc": "All allies: Restore HP All allies: Remove 8 status ailments Activate a special effect after 1 turn",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "cleanse",
+   "heal"
+  ],
+  "mp": "66"
+ },
+ {
+  "id": "771050040",
+  "name": "Muscle of the Mighty Sea",
+  "desc": "Reduce DEF for all enemies Reduce resistance to all 8 elements for all enemies Restore HP and MP to caster",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "break",
+   "heal",
+   "imperil"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771006322",
+  "name": "My Bunghole Will Not Wait",
+  "desc": "(One use every 10 turns) Consume own LB gauge (1000) to reduce damage taken and activate morale-based barrier for all allies, and enable caster to evade some physical attacks five times",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "barrier",
+   "lb",
+   "mitigation"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771166302",
+  "name": "My Bunghole Will Not Wait",
+  "desc": "(One use every 10 turns) Consume own LB gauge (1000) to reduce damage taken and activate morale-based barrier for all allies, and enable caster to evade some physical attacks five times",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "barrier",
+   "lb",
+   "mitigation"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771000910",
+  "name": "No Time to Stop",
+  "desc": "Self: Boost fire/ice/lightning/wind damage (LB/abilities) Self: Boost fire/ice/lightning/wind damage (LB/magic) Self: Boost ATK Self: Boost certain abilities",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff"
+  ],
+  "mp": "250"
+ },
+ {
+  "id": "771001622",
+  "name": "No Way, Beavis",
+  "desc": "(One use every 10 turns) Consume own LB gauge (1000) to reduce damage taken and activate morale-based barrier for all allies, and enable caster to evade some physical attacks five times",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "barrier",
+   "lb",
+   "mitigation"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771160002",
+  "name": "No Way, Beavis",
+  "desc": "(One use every 10 turns) Consume own LB gauge (1000) to reduce damage taken and activate morale-based barrier for all allies, and enable caster to evade some physical attacks five times",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "barrier",
+   "lb",
+   "mitigation"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771001634",
+  "name": "No Way, Huh-huh",
+  "desc": "Grant auto-revive to one ally",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "reraise",
+   "revive"
+  ],
+  "mp": "30"
+ },
+ {
+  "id": "771060035",
+  "name": "Opening Flare Screen",
+  "desc": "All allies: Boost light resistance Self: Cover allies against physical attacks",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "cover",
+   "imperil"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771001014",
+  "name": "Orders Received",
+  "desc": "Boost stats by a flat amount Boost damage of chained attacks Boost LB damage Boost equipment stats Enable certain abilities",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "lb"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771000302",
+  "name": "Paddlewheel Splash",
+  "desc": "All enemies: Deal physical damage",
+  "family": "Bolting Strike",
+  "familyId": "22",
+  "tags": [
+   "chain",
+   "physical"
+  ],
+  "mp": "120"
+ },
+ {
+  "id": "771030034",
+  "name": "Paddlewheel Twister",
+  "desc": "All enemies: Reduce dagger resistance All enemies: Reduce DEF and SPR Self: Boost ATK All enemies: Deal physical damage that increases with consecutive use",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "break",
+   "buff",
+   "imperil",
+   "physical"
+  ],
+  "mp": "300"
+ },
+ {
+  "id": "771030035",
+  "name": "Paddlewheel Twister",
+  "desc": "All enemies: Reduce dagger resistance All enemies: Reduce DEF and SPR Self: Boost ATK All enemies: Deal physical damage that increases with consecutive use",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "break",
+   "buff",
+   "imperil",
+   "physical"
+  ],
+  "mp": "300"
+ },
+ {
+  "id": "771050038",
+  "name": "Pappy's Old Lessons",
+  "desc": "Boost physical damage against all 12 races for caster Boost magic damage against all 12 races for caster Boost ATK, DEF, MAG, and SPR for caster Mitigate damage taken by caster Fill caster's LB gauge",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff",
+   "lb",
+   "magic",
+   "mitigation",
+   "physical"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771719008",
+  "name": "Peace-Sign Rush",
+  "desc": "Deal wind damage and chance of inflicting confusion on all enemies, and boost earth resistance for all allies",
+  "family": "10",
+  "familyId": "10",
+  "tags": [
+   "chain",
+   "imperil"
+  ],
+  "mp": "48"
+ },
+ {
+  "id": "771000501",
+  "name": "Photo with the Crew",
+  "desc": "Boost LB damage by 50% [When dual-wielding] Boost equipment ATK by 100%",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "lb"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771000602",
+  "name": "Piercing Volley",
+  "desc": "1 enemy: Deal physical damage 1 enemy: Reduce lightning, water, and light resistance",
+  "family": "Absolute Mirror of Equity",
+  "familyId": "2",
+  "tags": [
+   "chain",
+   "imperil",
+   "physical"
+  ],
+  "mp": "150"
+ },
+ {
+  "id": "771094003",
+  "name": "Pin-Down Bolt",
+  "desc": "Reduce accuracy of some physical attacks for all enemies",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "heal"
+  ],
+  "mp": "100"
+ },
+ {
+  "id": "771054004",
+  "name": "Pipe Smoke Screen",
+  "desc": "All enemies: Reduce physical accuracy All enemies: Inflict blind",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "heal"
+  ],
+  "mp": "60"
+ },
+ {
+  "id": "771730025",
+  "name": "Piper's Limit Push+",
+  "desc": "Boost LB gauge fill rate for all allies and damage all enemies",
+  "family": "5",
+  "familyId": "5",
+  "tags": [
+   "chain",
+   "lb"
+  ],
+  "mp": "45"
+ },
+ {
+  "id": "771000309",
+  "name": "Promise of Adventure",
+  "desc": "Flat ATK boost: 1500 Boost physical/magic damage against all 12 monster types: 100%",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "magic"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771500045",
+  "name": "Protect the Weak",
+  "desc": "Increase MP by 50% and draw attacks by 70%.",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "provoke"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771030041",
+  "name": "Quick Grab Gag",
+  "desc": "All enemies: Reduce ATK/DEF/MAG/SPR All enemies: Chance to steal Self: Fill LB gauge",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "break",
+   "lb"
+  ],
+  "mp": "120"
+ },
+ {
+  "id": "771094006",
+  "name": "Rally the Squad",
+  "desc": "Boost accuracy of some physical attacks and fill LB gauge for all allies",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "heal",
+   "lb"
+  ],
+  "mp": "100"
+ },
+ {
+  "id": "771000601",
+  "name": "Rapid Rifle Burst",
+  "desc": "1 enemy: Deal physical damage",
+  "family": "Absolute Mirror of Equity",
+  "familyId": "2",
+  "tags": [
+   "chain",
+   "physical"
+  ],
+  "mp": "200"
+ },
+ {
+  "id": "771280044",
+  "name": "Reef Technique",
+  "desc": "[Combo Ability] One ally: Cure 7 status ailments",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "cleanse"
+  ],
+  "mp": "60"
+ },
+ {
+  "id": "771030043",
+  "name": "Riverboat Trickery",
+  "desc": "All enemies: Reduce DEF All enemies: Reduce lightning/wind/light resistance",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "break",
+   "imperil"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771260022",
+  "name": "Royal Scepter Sweep",
+  "desc": "1 enemy: Deal fire magic damage 1 enemy: Reduce fire resistance Self: Remove certain status effects Self: Add fire element to physical attacks",
+  "family": "Chaos Wave Awakened",
+  "familyId": "14",
+  "tags": [
+   "chain",
+   "imperil",
+   "magic"
+  ],
+  "mp": "150"
+ },
+ {
+  "id": "771050008",
+  "name": "Salt Air Breathing II",
+  "desc": "Recover MP each turn: 8%",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "cover"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771001411",
+  "name": "Sanctuary of Etheria",
+  "desc": "(One use every 10 turns) Activate morale-based barrier and reduce physical and magic damage dealt by demons, humans, and fairies to all allies, and fill morale gauge",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "barrier",
+   "magic"
+  ],
+  "mp": "350"
+ },
+ {
+  "id": "771140018",
+  "name": "Sanctuary of Etheria",
+  "desc": "(One use every 10 turns) Activate morale-based barrier and reduce physical and magic damage dealt by demons, humans, and fairies to all allies, and fill morale gauge",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "barrier",
+   "magic"
+  ],
+  "mp": "350"
+ },
+ {
+  "id": "771145005",
+  "name": "Sanctuary of Etheria +1",
+  "desc": "(One use every 9 turns) Activate morale-based barrier and reduce physical and magic damage dealt by demons, humans, and fairies to all allies, and fill morale gauge",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "barrier",
+   "magic"
+  ],
+  "mp": "350"
+ },
+ {
+  "id": "771145006",
+  "name": "Sanctuary of Etheria +1",
+  "desc": "(One use every 9 turns) Activate morale-based barrier and reduce physical and magic damage dealt by demons, humans, and fairies to all allies, and fill morale gauge",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "barrier",
+   "magic"
+  ],
+  "mp": "350"
+ },
+ {
+  "id": "771000906",
+  "name": "Scarlet Field",
+  "desc": "[Allied area]Deploy an area effect that boosts fire/ice/lightning/wind physical and magic damage",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "field",
+   "magic"
+  ],
+  "mp": "300"
+ },
+ {
+  "id": "771000919",
+  "name": "Scarlet Heartshot",
+  "desc": "All enemies: Deal physical damage All allies: Fill LB gauge Self: Enable certain abilities",
+  "family": "Bolting Strike",
+  "familyId": "22",
+  "tags": [
+   "chain",
+   "lb",
+   "physical"
+  ],
+  "mp": "150"
+ },
+ {
+  "id": "771000908",
+  "name": "Scarlet Shatter",
+  "desc": "One enemy: Reduce DEF/SPR One enemy: Reduce fire/ice/lightning/wind resistance One enemy: Reduce sword resistance",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "break",
+   "imperil"
+  ],
+  "mp": "250"
+ },
+ {
+  "id": "771050002",
+  "name": "Sea Brawler vs Beasts III",
+  "desc": "Boost physical/magic damage against beasts by 200%",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "magic"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771050004",
+  "name": "Sea Brawler vs Bugs III",
+  "desc": "Boost physical and magic damage against insects by 200%",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "magic"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771050003",
+  "name": "Sea Brawler vs Plants III",
+  "desc": "Boost physical/magic damage against plants: 200%",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "magic"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771000805",
+  "name": "Shield of Every World",
+  "desc": "Boost LB damage Allow dual wield Restore MP each turn Boost counter damage Boost counter chance",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "lb"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771160015",
+  "name": "Shut Up, Butt-head - Demon",
+  "desc": "Physical and magic killer against demons for 5 turns (one use every 5 turns).",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "killer"
+  ],
+  "mp": "200"
+ },
+ {
+  "id": "771160014",
+  "name": "Shut Up, Butt-head - Fairy",
+  "desc": "Physical and magic killer against fairies for 5 turns (one use every 5 turns).",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "killer"
+  ],
+  "mp": "200"
+ },
+ {
+  "id": "771160012",
+  "name": "Shut Up, Butt-head - Human",
+  "desc": "Physical and magic killer against humans for 5 turns (one use every 5 turns).",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "killer"
+  ],
+  "mp": "200"
+ },
+ {
+  "id": "771160013",
+  "name": "Shut Up, Butt-head - Undead",
+  "desc": "Physical and magic killer against undead for 5 turns (one use every 5 turns).",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "killer"
+  ],
+  "mp": "200"
+ },
+ {
+  "id": "771000701",
+  "name": "Silent Cleaving",
+  "desc": "Boost LB damage Boost damage of chained attacks",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "lb"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771730040",
+  "name": "Sleeper Hold Rush",
+  "desc": "Deal partial unmitigated damage to all enemies two times",
+  "family": "Aureole Ray",
+  "familyId": "9",
+  "tags": [
+   "chain",
+   "mitigation"
+  ],
+  "mp": "78"
+ },
+ {
+  "id": "771730026",
+  "name": "Sleeper Hold Smash",
+  "desc": "Deal fire damage to one enemy, boost fire resistance for all allies, boost own ATK, and boost damage of certain abilities",
+  "family": "5",
+  "familyId": "5",
+  "tags": [
+   "chain",
+   "imperil"
+  ],
+  "mp": "45"
+ },
+ {
+  "id": "771000509",
+  "name": "Sleeves Rolled Up",
+  "desc": "Self: Boost ATK/DEF/MAG/SPR",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771841008",
+  "name": "Snack Dash Strike",
+  "desc": "Reduce wind and earth resistance and deal wind and earth magic damage to all enemies, and boost wind and earth resistance for all allies",
+  "family": "13",
+  "familyId": "13",
+  "tags": [
+   "chain",
+   "imperil",
+   "magic"
+  ],
+  "mp": "36"
+ },
+ {
+  "id": "771001305",
+  "name": "Snake Mountain Flame",
+  "desc": "Deal fire magic damage to all enemies. Reduce their fire resistance by 130%.",
+  "family": "Chaos Wave Awakened",
+  "familyId": "14",
+  "tags": [
+   "chain",
+   "imperil",
+   "magic"
+  ],
+  "mp": "150"
+ },
+ {
+  "id": "771001304",
+  "name": "Snake Mountain Shadow",
+  "desc": "Deal dark magic damage to all enemies. Reduce their dark resistance by 130%.",
+  "family": "Chaos Wave Awakened",
+  "familyId": "14",
+  "tags": [
+   "chain",
+   "imperil",
+   "magic"
+  ],
+  "mp": "150"
+ },
+ {
+  "id": "771780006",
+  "name": "Snuka's Limit Surge",
+  "desc": "Damage all enemies and boost LB gauge fill rate for all allies",
+  "family": "Aureole Ray",
+  "familyId": "9",
+  "tags": [
+   "chain",
+   "lb"
+  ],
+  "mp": "52"
+ },
+ {
+  "id": "771250056",
+  "name": "Soap Suds Rally V",
+  "desc": "All allies: Boost fire/water/dark resistance All allies: Cure 8 status ailments All allies: Cure zombie",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "cleanse",
+   "imperil"
+  ],
+  "mp": "150"
+ },
+ {
+  "id": "771750022",
+  "name": "Spotlight Bolt",
+  "desc": "Lightning and light damage to all enemies",
+  "family": "Aureole Ray",
+  "familyId": "9",
+  "tags": [
+   "chain"
+  ],
+  "mp": "64"
+ },
+ {
+  "id": "771090032",
+  "name": "Squad Gets Back Up",
+  "desc": "All allies: Revive fallen allies",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "revive"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771000912",
+  "name": "Squad Rally",
+  "desc": "One enemy: Deal physical damage All allies: Boost fire/water/light resistance All allies: Boost ATK/DEF/MAG/SPR",
+  "family": "Bolting Strike",
+  "familyId": "22",
+  "tags": [
+   "buff",
+   "chain",
+   "imperil",
+   "physical"
+  ],
+  "mp": "250"
+ },
+ {
+  "id": "771000615",
+  "name": "Squad Resistance Drill",
+  "desc": "All allies: Boost wind, light, and dark resistance",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "imperil"
+  ],
+  "mp": "180"
+ },
+ {
+  "id": "771000510",
+  "name": "Squint of the Sea",
+  "desc": "One enemy: Deal physical damage",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "physical"
+  ],
+  "mp": "300"
+ },
+ {
+  "id": "771570037",
+  "name": "St. Olaf Revival",
+  "desc": "All allies: Grant auto-revive",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "reraise",
+   "revive"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771120007",
+  "name": "Stalwart Champion",
+  "desc": "Raises stats by a percentage, more with certain equipment, and can survive a fatal hit (passive).",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "revive"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771000301",
+  "name": "Steam Whistle Burst",
+  "desc": "1 enemy: Deal physical damage 1 enemy: Reduce lightning, wind, and light resistance",
+  "family": "Absolute Mirror of Equity",
+  "familyId": "2",
+  "tags": [
+   "chain",
+   "imperil",
+   "physical"
+  ],
+  "mp": "150"
+ },
+ {
+  "id": "771000905",
+  "name": "Storm Bolt Field",
+  "desc": "[Allied field] Deploy a lightning physical and magic damage-boosting field",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "field",
+   "magic"
+  ],
+  "mp": "300"
+ },
+ {
+  "id": "771000707",
+  "name": "Sweeping Arc",
+  "desc": "Damage all enemies",
+  "family": "Bolting Strike",
+  "familyId": "22",
+  "tags": [
+   "chain"
+  ],
+  "mp": "120"
+ },
+ {
+  "id": "771000603",
+  "name": "Sweeping Fire",
+  "desc": "All enemies: Deal physical damage All enemies: Reduce ATK/MAG",
+  "family": "Bolting Strike",
+  "familyId": "22",
+  "tags": [
+   "break",
+   "chain",
+   "physical"
+  ],
+  "mp": "120"
+ },
+ {
+  "id": "771030031",
+  "name": "Swipe the Armor",
+  "desc": "One enemy: Reduce DEF/SPR One enemy: Reduce lightning/wind/light resistance One enemy: Reduce dagger/sword/throwing weapon resistance",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "break",
+   "imperil"
+  ],
+  "mp": "250"
+ },
+ {
+  "id": "771030029",
+  "name": "Swipe the Shield",
+  "desc": "One enemy: Reduce DEF/SPR",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "break"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771030030",
+  "name": "Swipe the Shield",
+  "desc": "1 enemy: Reduce DEF/SPR",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "break"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771001402",
+  "name": "Sword of Protection: Steadfast Oath",
+  "desc": "Activate barrier for caster and fill morale gauge at the start of every turn while a specific bonded ally is in party and not KO'd",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "barrier"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771000303",
+  "name": "Tail-Spin Twister",
+  "desc": "All enemies: Reduce dagger resistance All enemies: Reduce DEF and SPR Self: Boost ATK All enemies: Deal physical damage that increases with consecutive use",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "break",
+   "buff",
+   "imperil",
+   "physical"
+  ],
+  "mp": "300"
+ },
+ {
+  "id": "771094004",
+  "name": "Take Cover!",
+  "desc": "All allies: Reduce damage taken All allies: Reduce physical damage taken All allies: Reduce magic damage taken",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "break",
+   "cover",
+   "magic",
+   "mitigation",
+   "physical"
+  ],
+  "mp": "300"
+ },
+ {
+  "id": "771000508",
+  "name": "That Is Enough",
+  "desc": "One enemy: Reduce DEF/SPR",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "break"
+  ],
+  "mp": "250"
+ },
+ {
+  "id": "771001633",
+  "name": "That Would Be Cool",
+  "desc": "Revive one KO'd ally",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "revive"
+  ],
+  "mp": "50"
+ },
+ {
+  "id": "771719005",
+  "name": "Tie-Dye Wallop",
+  "desc": "Chance of instantly KO'ing or dealing earth damage to all enemies, and boost lightning resistance for all allies",
+  "family": "30",
+  "familyId": "30",
+  "tags": [
+   "chain",
+   "imperil"
+  ],
+  "mp": "48"
+ },
+ {
+  "id": "771000511",
+  "name": "Tough as Old Rope",
+  "desc": "Self: Boost water/wind/earth damage (LB/abilities) Self: Boost water/wind/earth damage (LB/magic) Self: Boost ATK Self: Boost certain abilities",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff"
+  ],
+  "mp": "250"
+ },
+ {
+  "id": "771006333",
+  "name": "TP for My Bunghole",
+  "desc": "Revive one KO'd ally",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "revive"
+  ],
+  "mp": "50"
+ },
+ {
+  "id": "771166315",
+  "name": "TP for Your Bunghole - Demon",
+  "desc": "Physical and magic killer against demons for 5 turns (one use every 5 turns).",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "killer"
+  ],
+  "mp": "200"
+ },
+ {
+  "id": "771166314",
+  "name": "TP for Your Bunghole - Fairy",
+  "desc": "Physical and magic killer against fairies for 5 turns (one use every 5 turns).",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "killer"
+  ],
+  "mp": "200"
+ },
+ {
+  "id": "771166312",
+  "name": "TP for Your Bunghole - Human",
+  "desc": "Physical and magic killer against humans for 5 turns (one use every 5 turns).",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "killer"
+  ],
+  "mp": "200"
+ },
+ {
+  "id": "771166313",
+  "name": "TP for Your Bunghole - Undead",
+  "desc": "Physical and magic killer against undead for 5 turns (one use every 5 turns).",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "killer"
+  ],
+  "mp": "200"
+ },
+ {
+  "id": "771000817",
+  "name": "Transfusing Blade",
+  "desc": "Damage all enemies, and other effects",
+  "family": "Bolting Strike",
+  "familyId": "22",
+  "tags": [
+   "chain"
+  ],
+  "mp": "60"
+ },
+ {
+  "id": "771001318",
+  "name": "True Face of Havoc",
+  "desc": "Restore the caster’s HP. Grant the caster an HP barrier.",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "barrier"
+  ],
+  "mp": "200"
+ },
+ {
+  "id": "771130033",
+  "name": "True Face of Havoc",
+  "desc": "Restore the caster’s HP. Grant the caster an HP barrier.",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "barrier"
+  ],
+  "mp": "200"
+ },
+ {
+  "id": "771030042",
+  "name": "Unsinkable Deckhand",
+  "desc": "Self: Boost physical damage against all races Self: Boost magic damage against all races Self: Boost ATK Self: Boost LB damage Self: Enable certain abilities",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff",
+   "lb",
+   "magic",
+   "physical"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771070021",
+  "name": "Vanishing Stance",
+  "desc": "(One use every 5 turns) Boost ATK, restore HP and MP, and caster can evade some physical attacks two times, and enable absolute mirror of equity for two turns to caster",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff",
+   "heal"
+  ],
+  "mp": "99"
+ },
+ {
+  "id": "771070024",
+  "name": "Vanishing Stance",
+  "desc": "(One use every 5 turns) Boost ATK, restore HP and MP, and caster can evade some physical attacks two times, and enable absolute mirror of equity for two turns to caster",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff",
+   "heal"
+  ],
+  "mp": "99"
+ },
+ {
+  "id": "771075031",
+  "name": "Vanishing Stance +1",
+  "desc": "(One use every 5 turns) Boost ATK for 3 turns, restore HP and MP, and caster can evade some physical attacks two times, and enable absolute mirror of equity for two turns to caster",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "buff",
+   "heal"
+  ],
+  "mp": "99"
+ },
+ {
+  "id": "771250074",
+  "name": "Warm Washtub Remedy",
+  "desc": "All allies: Restore HP All allies: Cure 8 status ailments",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "cleanse",
+   "heal"
+  ],
+  "mp": "26"
+ },
+ {
+  "id": "771250019",
+  "name": "Washboard Banjo Guard",
+  "desc": "All allies: Grant an HP barrier All allies: Boost resistance to all 8 standard status ailments Self: Enable certain abilities Activate a specific effect after 4T",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "barrier",
+   "cleanse",
+   "imperil"
+  ],
+  "mp": "250"
+ },
+ {
+  "id": "771250020",
+  "name": "Washboard Banjo Guard",
+  "desc": "All allies: Grant an HP barrier All allies: Boost resistance to all 8 standard status ailments Self: Enable certain abilities Activate a specific effect after 4T",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "barrier",
+   "cleanse",
+   "imperil"
+  ],
+  "mp": "250"
+ },
+ {
+  "id": "771250022",
+  "name": "Washtub Shield Chorus",
+  "desc": "All allies: Grant an HP barrier All allies: Boost resistance to 8 status ailments All allies: Fill LB gauge Self: Enable certain abilities",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "barrier",
+   "cleanse",
+   "imperil",
+   "lb"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771810027",
+  "name": "Wendi's Limit Crest",
+  "desc": "Damage all enemies and boost own LB gauge fill rate",
+  "family": "Aureole Ray",
+  "familyId": "9",
+  "tags": [
+   "chain",
+   "lb"
+  ],
+  "mp": "72"
+ },
+ {
+  "id": "771000706",
+  "name": "Whispered Cut",
+  "desc": "Damage one enemy, and other effects",
+  "family": "Stardust Ray",
+  "familyId": "25",
+  "tags": [
+   "chain"
+  ],
+  "mp": "150"
+ },
+ {
+  "id": "771075047",
+  "name": "Whispered Cut +1",
+  "desc": "Damage one enemy (33000%), and reduce dark resistance by 130%",
+  "family": "Stardust Ray",
+  "familyId": "25",
+  "tags": [
+   "chain",
+   "imperil"
+  ],
+  "mp": "150"
+ },
+ {
+  "id": "771075048",
+  "name": "Whispered Cut +1",
+  "desc": "Damage one enemy (33000%), and reduce dark resistance by 130%",
+  "family": "Stardust Ray",
+  "familyId": "25",
+  "tags": [
+   "chain",
+   "imperil"
+  ],
+  "mp": "150"
+ },
+ {
+  "id": "771075049",
+  "name": "Whispered Cut +2",
+  "desc": "Damage one enemy (37000%), and reduce dark resistance by 130%",
+  "family": "Stardust Ray",
+  "familyId": "25",
+  "tags": [
+   "chain",
+   "imperil"
+  ],
+  "mp": "150"
+ },
+ {
+  "id": "771030003",
+  "name": "Whistle Breath II",
+  "desc": "Recover MP each turn: 8%",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "cover"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771160010",
+  "name": "Whoa, Check It Out",
+  "desc": "Raises allies' stats and lowers enemies' element resistance for 5 turns (one use every 5 turns).",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "imperil",
+   "revive"
+  ],
+  "mp": "120"
+ },
+ {
+  "id": "771160018",
+  "name": "Whoa, That Was Cool",
+  "desc": "Raises LB gauge fill and boosts the user (passive).",
+  "family": "",
+  "familyId": "",
+  "tags": [
+   "lb",
+   "revive"
+  ],
+  "mp": "0"
+ },
+ {
+  "id": "771841005",
+  "name": "Zoinks Whirl",
+  "desc": "Reduce fire and ice resistance and deal fire and ice magic damage to all enemies, and boost fire and ice resistance for all allies",
+  "family": "23",
+  "familyId": "23",
+  "tags": [
+   "chain",
+   "imperil",
+   "magic"
+  ],
+  "mp": "36"
+ }
+]

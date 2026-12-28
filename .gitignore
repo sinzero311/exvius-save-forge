@@ -45,3 +45,5 @@ saves/
 campaign*.json
 *.save
 screenshots-private/
+forge-ui/node_modules/
+forge-ui/dist/
